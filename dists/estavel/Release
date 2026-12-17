@@ -1,0 +1,20 @@
+Architectures: amd64 all
+Codename: estavel
+Components: main
+Date: Thu, 17 Dec 2026 23:37:56 +0000
+Description: Programas do Lavyn OS
+Label: Lavyn OS
+Origin: Lavyn OS
+Suite: estavel
+MD5Sum:
+ 4653f3a7a3f64970d8dfd87ec7b1e3ce             7818 main/binary-amd64/Packages
+ 4108ff23b610184a4b12fc051813d652             2092 main/binary-amd64/Packages.gz
+SHA1:
+ 13f1158918824f42ff20ea273ea4a10aa791ba19             7818 main/binary-amd64/Packages
+ 5a2bd25dd07b4006f6605c34d0b45c07fb9e1174             2092 main/binary-amd64/Packages.gz
+SHA256:
+ 7310dabba1c874a72b00de5529205e88d5af8b21118b7867a4ff84f052fbf275             7818 main/binary-amd64/Packages
+ 982194ace787ad84ed9302dd4585978555510424a312a51d93382c3079b755ec             2092 main/binary-amd64/Packages.gz
+SHA512:
+ 861b734d014fc092f6dda8ddf33626b97aab31a6e1001f90b44d671ba40d116958ba7faa72b741b296418f302da8a1e1f6608e7d42ede051c0224296e165310d             7818 main/binary-amd64/Packages
+ bd0c4f3f9976aeabe60aa844a4b7d2e824a288a5cc8c9a0968443353f704ef834421795efa4cb78dc8fed9062b383ae413f92f2ddd3556505b433b972a53e25d             2092 main/binary-amd64/Packages.gz
