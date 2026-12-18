@@ -4,27 +4,31 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: estavel
 Components: main
-Date: Thu, 17 Dec 2026 23:37:56 +0000
+Date: Fri, 18 Dec 2026 00:45:33 +0000
 Description: Programas do Lavyn OS
 Label: Lavyn OS
 Origin: Lavyn OS
 Suite: estavel
 MD5Sum:
- 4653f3a7a3f64970d8dfd87ec7b1e3ce             7818 main/binary-amd64/Packages
- 4108ff23b610184a4b12fc051813d652             2092 main/binary-amd64/Packages.gz
+ d2c67e5b1e44ec52a1407b2f230d06dd             1119 Release
+ 26e34ae7427ee1b9cbc9834cc5639edf             8992 main/binary-amd64/Packages
+ a8f78281512ca120c6dac93950a1408f             2282 main/binary-amd64/Packages.gz
 SHA1:
- 13f1158918824f42ff20ea273ea4a10aa791ba19             7818 main/binary-amd64/Packages
- 5a2bd25dd07b4006f6605c34d0b45c07fb9e1174             2092 main/binary-amd64/Packages.gz
+ 91a229445a52e3518f1c2eabf1907c9f40eef014             1119 Release
+ a0e1501c082b44544ac028ae935d383f2209475c             8992 main/binary-amd64/Packages
+ a1e349cfdca117d6c9a653d5e4a6f8598fbca35b             2282 main/binary-amd64/Packages.gz
 SHA256:
- 7310dabba1c874a72b00de5529205e88d5af8b21118b7867a4ff84f052fbf275             7818 main/binary-amd64/Packages
- 982194ace787ad84ed9302dd4585978555510424a312a51d93382c3079b755ec             2092 main/binary-amd64/Packages.gz
+ 096c250d40f9ff8544a0a6d5e482828fa5f342c9db162db737f1403e44d6f853             1119 Release
+ cfe485fa4192274a96c021078ac7554eb6fcc430917946866bfe2a6b18fc183d             8992 main/binary-amd64/Packages
+ 8d6251584ab5819104a1bf03bbf7e70462032a5fa1090a2cdb45f5761bde7f47             2282 main/binary-amd64/Packages.gz
 SHA512:
- 861b734d014fc092f6dda8ddf33626b97aab31a6e1001f90b44d671ba40d116958ba7faa72b741b296418f302da8a1e1f6608e7d42ede051c0224296e165310d             7818 main/binary-amd64/Packages
- bd0c4f3f9976aeabe60aa844a4b7d2e824a288a5cc8c9a0968443353f704ef834421795efa4cb78dc8fed9062b383ae413f92f2ddd3556505b433b972a53e25d             2092 main/binary-amd64/Packages.gz
+ b733cab09090611caab6d34cbf5a8996edd25d53820a62effd5ce05499472723ce8c59964f12eab30c378ee582ce864498cd05ede2fa6cc77f68154597e9ce08             1119 Release
+ 85a7fc8fefa03981483d7287ff8bcd5c9897f0076fe4849e08e74d4929e6481b568d1c072d41dc1efb0eddfd7c326cb2d52276cb46e2b40a6457bca8f96c3822             8992 main/binary-amd64/Packages
+ b85215305fdbf2cdbc4ca8c2091f2a710f624b9db806cea198ac2bf0fd706334ecaa651eb3954edd887aea9948911cab7d164fd6795f5cb3466106390171e617             2282 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTL20NEg1LgyUUYuyEmnjHSUuRPYgUCayRyVAAKCRAmnjHSUuRP
-YnLJAQDA8lQiNRDGQPVOnZNGp6+KRfjcmUBi8IkLfYpB934jYQD8C4IWbYkwSErZ
-WunPm+TgvXVRQaK0PT2Ez+xgwykQSAU=
-=AfPb
+iHUEARYKAB0WIQTL20NEg1LgyUUYuyEmnjHSUuRPYgUCaySCLQAKCRAmnjHSUuRP
+YofvAP9FxOA9ywMXu0HKLvKgEFtzq0qBaBP20XKIvSrM3QHG+wEAhLpmnE0iGrpa
+I3NT8stNGwfO5n6CySiVCXBOTi9hOQM=
+=fmma
 -----END PGP SIGNATURE-----

@@ -15,6 +15,23 @@ Homepage: https://github.com/lavyn-os/programas
 Description: contas simples, científica e conversões
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
 
+Package: lavyn2-calculadora
+Architecture: amd64
+Version: 1.0.1
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Filename: pool/main/lavyn2-calculadora_1.0.1_amd64.deb
+Size: 1585340
+MD5sum: f18aa1e44499f5c7a464d6336ad9d32d
+SHA1: df40bdce434f06acef0f437d346f51456e7a51e7
+SHA256: 4da0c5949ed8e2291da9cbe4e4fd5e2b198ac0be89659cb91b538ecccc78ebb9
+SHA512: 07d97ad1eb51809f43c85ef3184aa7e502474aecbc34dadfd88353eeb7002d8e197d8bfa35ac09de7e4d877ba92c693f21cbfb37490166cd54709771c1eda509
+Homepage: https://github.com/lavyn-os/programas
+Description: contas simples, científica e conversões
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
 Package: lavyn2-calendario
 Architecture: amd64
 Version: 1.0.0

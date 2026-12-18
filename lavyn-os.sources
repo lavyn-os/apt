@@ -1,0 +1,6 @@
+# Programas do Lavyn OS (repositório lavyn-os/apt no GitHub): as atualizações deles aparecem na Vitryn
+Types: deb
+URIs: https://lavyn-os.github.io/apt
+Suites: estavel
+Components: main
+Signed-By: /usr/share/keyrings/lavyn-os.gpg
