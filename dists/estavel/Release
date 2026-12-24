@@ -1,24 +1,24 @@
 Architectures: amd64 all
 Codename: estavel
 Components: main
-Date: Fri, 18 Dec 2026 22:13:07 +0000
+Date: Thu, 24 Dec 2026 07:27:32 +0000
 Description: Programas do Lavyn OS
 Label: Lavyn OS
 Origin: Lavyn OS
 Suite: estavel
 MD5Sum:
- e727ca9e9b7c291e2bb12ca4a9cbc8d3             1491 Release
- 1ff20a630bf8f8823e63e15cf3abc4d7            16810 main/binary-amd64/Packages
- 71b10319311c0016736942f9d5a4f2b0             3609 main/binary-amd64/Packages.gz
+ 9a5fb2656b0a63478d28dab2d8e238d6             1491 Release
+ 1042d73eda2206c93aa79091c9e49d48            27301 main/binary-amd64/Packages
+ 4ef188e79b5512c4e11c15fa13251972             5541 main/binary-amd64/Packages.gz
 SHA1:
- 653432aa54b6b3682927141d6fa4224c476064c2             1491 Release
- e59b34151655bcedde827162449f63c6c08d6872            16810 main/binary-amd64/Packages
- c785dadc2135824d58b810fbff92fa01b8373be7             3609 main/binary-amd64/Packages.gz
+ 2de0a3b3603d94f408637573b5d2d50cc7da8fb1             1491 Release
+ 642b87450199304e11bde162bb02f81598e5b7f8            27301 main/binary-amd64/Packages
+ 3b5011893f3fe5db6610098828d89932b7c724a5             5541 main/binary-amd64/Packages.gz
 SHA256:
- a839522b47bb8b5c8d01c8035e0c9c15808826a4ade7d1eedac28e8813f8530c             1491 Release
- 59328c6ec22cbc55659ce9454f8232ba070b8d51831e1163eca5571c327109d5            16810 main/binary-amd64/Packages
- 8abeb89b9d873f17b7e6190a99c2f47be4d46c6bbd84cc5fef43bd65526f9555             3609 main/binary-amd64/Packages.gz
+ c84f691dafc4f089ab2f726124b179f42378382cffbfde161506970848e93c29             1491 Release
+ bf3e166460701b882819c0034cb534325cbfcadf483fd74f185911c3e8d4835f            27301 main/binary-amd64/Packages
+ ad460256c586369c5d41266e5c82c2c37e755accf4bb16575685532592116ebe             5541 main/binary-amd64/Packages.gz
 SHA512:
- a7c09ec064bbcedfbf739eaeb5d48d9235e46123dad38e4ceb4a4d15feaaa9038abc896db6676f21c4e7e6d60fb8624dda96e00a6ad813d528f85957f3373e2f             1491 Release
- 6c9186d80fae9d3ae26ddc3eff2cf20336dd78a5e7f3e5e5ec2527a7e93aa0ab13ec8ed68223c9df57a2cf6cc145972736997ee4df7de1acfb390a63b0464e1d            16810 main/binary-amd64/Packages
- 437123bfa5851b94041995f63374d230c483417ac6b7802a10c237496af97ffc5cb06cd958c834b19c4650576136b9db10bfdc1adcd466de356c67a66ff7528c             3609 main/binary-amd64/Packages.gz
+ f9fb07f0c539d9b0b025b1d63923fdb5d250482305bb67db6adffaa3a076908341e8e5ffe52ab88eb531c0a58e05f2bc31261623c77288a8a81770b84f1eacae             1491 Release
+ 8e2d89b033125abd0a6d608a1f28b8b9fb24147eb33262f47e1a7762b691d87e29a4763e9391405fc13d9ed11e2b9df37a2af49188bbb6b7716121284abbf38b            27301 main/binary-amd64/Packages
+ 6949d941359e45e94f13f249d6e4409a7a4c9fe072e9de65588e1c4504e8b5cfebc0770d2d78ccc717505b992a0d64728c422cd7823504f501bf53ad856f534c             5541 main/binary-amd64/Packages.gz

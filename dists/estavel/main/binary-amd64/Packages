@@ -1,3 +1,20 @@
+Package: lavyn2-bloco
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, lavyn2-programas-comum (= 1.0.3), python3, python3-gi, libsecret-tools, restic, gstreamer1.0-plugins-good
+Filename: pool/main/lavyn2-bloco_1.0.3_amd64.deb
+Size: 2049940
+MD5sum: ad3f2579b706c7dda807ccb5b0a64873
+SHA1: 65b6d6bfe2cb2c5cebafa5ec2fd84ac8354476f0
+SHA256: 9f4f81feed1d3cb1e4439abfc5650cc4e7b18161617bd781fa60d8f6f33c4a1e
+SHA512: b50db5853e98831e87818e1feff6c23596c96af813e1739a139bb9553581ab64bf592c8f19a53d02b8c581928fcf3327b47e1892f1ebb2b96998cf610a559285
+Homepage: https://github.com/lavyn-os/programas
+Description: textos simples com fotos e áudios
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
 Package: lavyn2-calculadora
 Architecture: amd64
 Version: 1.0.0
@@ -49,6 +66,23 @@ Homepage: https://github.com/lavyn-os/programas
 Description: contas simples, científica e conversões
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
 
+Package: lavyn2-calculadora
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Filename: pool/main/lavyn2-calculadora_1.0.3_amd64.deb
+Size: 1816588
+MD5sum: e32ad205069a98a253652f54be5d5248
+SHA1: 9cbed18248f3651233fa2b6f41fbd0989c5fdaf2
+SHA256: ed1f37b1d5c1d1c01f734df7668f8df71f88c7e9cac0f39fe7dc655d2bf51bae
+SHA512: e3e469a66c950582f47a33d43189b4d2bcf2cf64fd25a87da4f2dfd5e7e641df2bfc76422b296482c4a54bc3f5d111e1f9daa026201328b1e717c710dc3851e9
+Homepage: https://github.com/lavyn-os/programas
+Description: contas simples, científica e conversões
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
 Package: lavyn2-calendario
 Architecture: amd64
 Version: 1.0.0
@@ -83,6 +117,40 @@ Homepage: https://github.com/lavyn-os/programas
 Description: agenda, feriados por estado e lembretes
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
 
+Package: lavyn2-calendario
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, lavyn2-programas-comum (= 1.0.3), python3
+Filename: pool/main/lavyn2-calendario_1.0.3_amd64.deb
+Size: 2002144
+MD5sum: 66adc44ff853191703c7d014c8a27e22
+SHA1: af32a501df55e4e573124a36ed0e007f4c30c5fa
+SHA256: 9ca1d45de57e41946fbfca029f2a67f9395a73ccec1b47cd042914192be39bf3
+SHA512: 53237ca5f1e7ff658eef59687ea956c651b96bea12cd4c170f8dfc39801c7507dc2a82f4acc6a381def5dce69437c366fa6791592c0d4276b83fe238b199ca4b
+Homepage: https://github.com/lavyn-os/programas
+Description: agenda, feriados por estado e lembretes
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
+Package: lavyn2-fluxo
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qt6-declarative-private-abi (= 6.8.2), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, lavyn2-programas-comum (= 1.0.3), python3, python3-gi, pkexec
+Filename: pool/main/lavyn2-fluxo_1.0.3_amd64.deb
+Size: 2419452
+MD5sum: e8740fbe3f86a0d4115234c1fd0452ee
+SHA1: a9fb61046c7bae8f8d143f175cc7c74f45fb8448
+SHA256: ae6a8d5523272dfdc482892ef39a0357f684194ddd13cd7095c591460d2c8faf
+SHA512: a34ab312d2cea400fe79e903f91bd4aae63830469a1ec04459f5c390a8919b682d2b571703a7a1ab9b84c999fafe2a6b3974e12701426d9b7a2ea2c07501726b
+Homepage: https://github.com/lavyn-os/programas
+Description: desempenho, processos, sensores e limpeza do computador
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
 Package: lavyn2-investimentos
 Architecture: amd64
 Version: 1.0.0
@@ -113,6 +181,23 @@ MD5sum: 3027d0c507cd14d6904220d7749a4a7c
 SHA1: 9b6dff5d20109d7236636639005b5cf6b4a11c36
 SHA256: 148fe27b0fce43f8c14f209d8deee5f99a9a634ba376421ab5d37162380b70fc
 SHA512: 58ad7b14aa07d3cb53acd1fb014d0b122e67c52bf735b82c6fa6750e406baea4576e34f10cee9fc417fec700a7f693e360ccb514864f9562c3d6ad0e7c744ebd
+Homepage: https://github.com/lavyn-os/programas
+Description: simulações de juros e investimentos
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
+Package: lavyn2-investimentos
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Filename: pool/main/lavyn2-investimentos_1.0.3_amd64.deb
+Size: 2620704
+MD5sum: a7155a34a53a0c789ec9a7c3675aece5
+SHA1: 0fe1ab9816d45912bb38a6240baefa65a0d6580a
+SHA256: e4de0610ab027f0d3330c4eb9bc5e09ef921c38d682bc1c69565dc34a7817a79
+SHA512: 87b95b5622ad85e0ee431b3682c1079929ef70a4e97d985754ed68a8229b72646ddd23c128b10c83dd008040a3ce886e788ce6a6560d18b7d51951ffe8572b06
 Homepage: https://github.com/lavyn-os/programas
 Description: simulações de juros e investimentos
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
@@ -151,6 +236,23 @@ Homepage: https://github.com/lavyn-os/programas
 Description: partes comuns dos programas do Lavyn OS
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
 
+Package: lavyn2-programas-comum
+Architecture: all
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: python3
+Filename: pool/main/lavyn2-programas-comum_1.0.3_all.deb
+Size: 130444
+MD5sum: e85db1cecc2ade7f835462da2ed26e31
+SHA1: 47951b7be2a436387d97fef61c8b93a80a6099f3
+SHA256: 494cb9f29c3b119b658a3c4004a36043648580d8c2e34a498c7fef39bb8baf57
+SHA512: 7ec29e0922200d5986533683934ea1a4a40e91c8411a7bcc775a2058571a201d06de22415f7fe2936d1d221f1d94a4bfd3520718fb2649bd6416cc85d40cef6b
+Homepage: https://github.com/lavyn-os/programas
+Description: partes comuns dos programas do Lavyn OS
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
 Package: lavyn2-relogio
 Architecture: amd64
 Version: 1.0.0
@@ -181,6 +283,23 @@ MD5sum: 683e26c014c5ed53bda7ebb05001743f
 SHA1: bb4bd7016ae1e4945f70d84242711e50e510d593
 SHA256: 787c0de2a4dbe5b3ce937e56cad7e3fe9996165422c74496909a0202d9ffdc7f
 SHA512: 5b4ecb0f4430cc6932abb8b3a5023b872378ea8e5d7ab2b5593258be7a8669266414295d71cc491d6fff279428179c885218042e4615761279e425170582ea4e
+Homepage: https://github.com/lavyn-os/programas
+Description: alarmes, cronômetro e timer
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
+Package: lavyn2-relogio
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, lavyn2-tempo (= 1.0.3), python3, libglib2.0-bin, pipewire-bin | pulseaudio-utils
+Filename: pool/main/lavyn2-relogio_1.0.3_amd64.deb
+Size: 2871020
+MD5sum: e5b61d9af4f311aa15cc15afcb3d29f8
+SHA1: b486ae4010ce229734c805cf83737722b7aadc1f
+SHA256: ffd9245001f7084470934054210b77c9af005f1e032740d0c8bbc1f7b19cfc7e
+SHA512: aa8906f1c61a1166c9d7e98b42927c8e1505fc4a247292c33e10ef8184e96022721aec046669743368b236f245a937978257c1aebf9004720589c5286e6383d6
 Homepage: https://github.com/lavyn-os/programas
 Description: alarmes, cronômetro e timer
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
@@ -219,6 +338,23 @@ Homepage: https://github.com/lavyn-os/programas
 Description: previsão do tempo da sua cidade
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
 
+Package: lavyn2-tempo
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, lavyn2-programas-comum (= 1.0.3), python3
+Filename: pool/main/lavyn2-tempo_1.0.3_amd64.deb
+Size: 1842132
+MD5sum: bc994182a2a4b3c28099abaf38fb9fca
+SHA1: 5faa2b721a6817e7cd24d4439b2cae6dbae8817b
+SHA256: 40d55ff7cd07426aa723880969e3f940facf78effdd0ce6d080757fb319833d8
+SHA512: 97bb707ef175a5a45b36435322308129850fa75daba08615ffa54d0b8f0990a7ad2472cdf4badf66d028d50f7e868f83bda3954d169b4237246688d30e284d44
+Homepage: https://github.com/lavyn-os/programas
+Description: previsão do tempo da sua cidade
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
 Package: lavyn2-viagens
 Architecture: amd64
 Version: 1.0.0
@@ -249,6 +385,23 @@ MD5sum: 48d9851b7f6a309731c35b0e7a4ed71e
 SHA1: 5c33bba87c2df37720ef9b8cbad395879ca29318
 SHA256: dfad7cdf321a72afa8cc0ff62163bf02b4df2d6250a3f5e207c1842a64de009b
 SHA512: 70bc168d5f929638d3415329c103589681157e132cae49507be43f282b3f5bef6b674157244aea4d667f44269f02b93a559dd08d4d6bcdce775a2237057e816e
+Homepage: https://github.com/lavyn-os/programas
+Description: roteiros, gastos e lugares
+ Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
+
+Package: lavyn2-viagens
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Lavyn OS <362526140+lavyn-web@users.noreply.github.com>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 6), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Filename: pool/main/lavyn2-viagens_1.0.3_amd64.deb
+Size: 2214952
+MD5sum: 75faf2697301bb57b931bff37ccb13c0
+SHA1: f22abf6e83042b75521bda9f417f6b2085856f88
+SHA256: a31068c904d0a2d54c0b7ae12854f39d9767ca8c319d1561569b787fb751a697
+SHA512: 13769eb2f787df544f8669d21646c7f9fc291b0a698a065673ae0ffd8d4a676ca47d898a3b82f6f114a21239894cad37a2e2edc6f39fccc11ed9d99daea22b4b
 Homepage: https://github.com/lavyn-os/programas
 Description: roteiros, gastos e lugares
  Programa do Lavyn OS, feito em QML + C++, sem anúncios e sem coleta de dados.
